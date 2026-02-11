@@ -1,0 +1,53 @@
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model User {
+  id        String    @id @default(cuid())
+  email     String    @unique
+  password  String
+  name      String?
+  role      String    @default("user") // 'user' or 'admin'
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+  pets      Pet[]
+}
+
+model Pet {
+  id            String    @id @default(cuid())
+  userId        String
+  user          User      @relation(fields: [userId], references: [id])
+  name          String
+  species       String    // e.g., 'dog', 'cat'
+  breed         String?
+  age           Int?
+  weight        Float?
+  gender        String?   // e.g., 'male', 'female'
+  neutered      Boolean?  @default(false)
+  allergies     String[]  @default([]) // JSONB equivalent for PostgreSQL
+  diseases      String[]  @default([]) // JSONB equivalent for PostgreSQL
+  activityLevel String?   // e.g., 'low', 'medium', 'high'
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+}
+
+model Category {
+  id            String     @id @default(cuid())
+  parentId      String?    // Self-referencing for hierarchical categories
+  parent        Category?  @relation("Subcategories", fields: [parentId], references: [id])
+  subcategories Category[] @relation("Subcategories")
+  level         Int        // 1: 대분류, 2: 중분류, 3: 소분류
+  nameKo        String
+  nameEn        String?
+  slug          String     @unique
+  descriptionKo String?
+  descriptionEn String?
+  tags          String[]   @default([]) // Tags for recommendation logic
+  createdAt     DateTime   @default(now())
+  updatedAt     DateTime   @updatedAt
+}

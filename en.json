@@ -1,0 +1,77 @@
+{
+  "common": {
+    "appName": "Pet Platform",
+    "home": "Home",
+    "about": "About",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "terms": "Terms of Service",
+    "privacy": "Privacy Policy",
+    "logout": "Logout",
+    "login": "Login",
+    "register": "Sign Up",
+    "mypage": "My Page",
+    "admin": "Admin",
+    "language": "Language"
+  },
+  "auth": {
+    "email": "Email",
+    "password": "Password",
+    "passwordConfirm": "Confirm Password",
+    "name": "Name",
+    "loginTitle": "Login",
+    "registerTitle": "Sign Up",
+    "alreadyHaveAccount": "Already have an account?",
+    "noAccount": "Don't have an account?",
+    "loginButton": "Login",
+    "registerButton": "Sign Up",
+    "loginSuccess": "Login successful",
+    "registerSuccess": "Sign up successful"
+  },
+  "pet": {
+    "petProfile": "Pet Profile",
+    "petName": "Pet Name",
+    "species": "Species",
+    "breed": "Breed",
+    "age": "Age",
+    "weight": "Weight",
+    "gender": "Gender",
+    "neutered": "Neutered",
+    "allergies": "Allergies",
+    "diseases": "Diseases",
+    "activityLevel": "Activity Level",
+    "myPets": "My Pets",
+    "addPet": "Add Pet",
+    "editPet": "Edit Pet",
+    "deletePet": "Delete Pet"
+  },
+  "category": {
+    "petFood": "Pet Food",
+    "petSupplies": "Pet Supplies",
+    "petServices": "Pet Services",
+    "petLifestyle": "Pet Lifestyle",
+    "petEntertainment": "Pet Entertainment",
+    "petFuneral": "Pet Funeral",
+    "mainFood": "Main Food",
+    "treats": "Treats",
+    "supplements": "Supplements",
+    "topups": "Topups",
+    "mealPlan": "Meal Plan"
+  },
+  "recommendation": {
+    "forYou": "Recommended for You",
+    "relatedServices": "Related Services",
+    "basedOnPet": "Based on Pet Info",
+    "basedOnHistory": "Based on History"
+  },
+  "mypage": {
+    "myPets": "My Pets",
+    "favorites": "Favorites",
+    "recentlyViewed": "Recently Viewed",
+    "recommendationHistory": "Recommendation History"
+  },
+  "footer": {
+    "copyright": "© 2024 Pet Platform. All rights reserved.",
+    "followUs": "Follow Us"
+  }
+}

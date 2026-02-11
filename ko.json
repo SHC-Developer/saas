@@ -1,0 +1,77 @@
+{
+  "common": {
+    "appName": "반려동물 통합 플랫폼",
+    "home": "홈",
+    "about": "소개",
+    "contact": "연락처",
+    "faq": "자주 묻는 질문",
+    "terms": "이용약관",
+    "privacy": "개인정보처리방침",
+    "logout": "로그아웃",
+    "login": "로그인",
+    "register": "회원가입",
+    "mypage": "마이페이지",
+    "admin": "관리자",
+    "language": "언어"
+  },
+  "auth": {
+    "email": "이메일",
+    "password": "비밀번호",
+    "passwordConfirm": "비밀번호 확인",
+    "name": "이름",
+    "loginTitle": "로그인",
+    "registerTitle": "회원가입",
+    "alreadyHaveAccount": "이미 계정이 있으신가요?",
+    "noAccount": "계정이 없으신가요?",
+    "loginButton": "로그인",
+    "registerButton": "회원가입",
+    "loginSuccess": "로그인 성공",
+    "registerSuccess": "회원가입 성공"
+  },
+  "pet": {
+    "petProfile": "반려동물 정보",
+    "petName": "반려동물 이름",
+    "species": "종",
+    "breed": "품종",
+    "age": "나이",
+    "weight": "몸무게",
+    "gender": "성별",
+    "neutered": "중성화 여부",
+    "allergies": "알러지",
+    "diseases": "기저질환",
+    "activityLevel": "활동량",
+    "myPets": "내 반려동물",
+    "addPet": "반려동물 추가",
+    "editPet": "반려동물 수정",
+    "deletePet": "반려동물 삭제"
+  },
+  "category": {
+    "petFood": "펫푸드",
+    "petSupplies": "펫용품",
+    "petServices": "펫 서비스",
+    "petLifestyle": "펫 라이프스타일",
+    "petEntertainment": "펫 엔터",
+    "petFuneral": "펫 장례",
+    "mainFood": "주식 사료",
+    "treats": "간식",
+    "supplements": "영양제",
+    "topups": "보충제",
+    "mealPlan": "정기식단 관리"
+  },
+  "recommendation": {
+    "forYou": "당신을 위한 추천",
+    "relatedServices": "함께 보면 좋은 서비스",
+    "basedOnPet": "반려동물 정보 기반",
+    "basedOnHistory": "조회 이력 기반"
+  },
+  "mypage": {
+    "myPets": "내 반려동물",
+    "favorites": "즐겨찾기",
+    "recentlyViewed": "최근 본 서비스",
+    "recommendationHistory": "추천 히스토리"
+  },
+  "footer": {
+    "copyright": "© 2024 반려동물 통합 플랫폼. 모든 권리 보유.",
+    "followUs": "우리를 팔로우하세요"
+  }
+}
